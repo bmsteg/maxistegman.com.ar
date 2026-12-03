@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brian Stegman · Desarrollador Full Stack</title>
+<title>Maxi Stegman · Desarrollador Full Stack</title>
+<link rel="canonical" href="https://maxistegman.com.ar/">
 <meta name="description" content="Desarrollador Full Stack: Next.js, React, TypeScript, Node.js, PHP y .NET. Plataformas en producción con integraciones de WhatsApp, Instagram e inteligencia artificial.">
-<meta property="og:title" content="Brian Stegman · Desarrollador Full Stack">
+<meta property="og:title" content="Maxi Stegman · Desarrollador Full Stack">
 <meta property="og:description" content="Plataformas web en producción, integraciones con WhatsApp e IA. Mirá mis proyectos y descargá mi CV.">
 <meta property="og:image" content="https://maxistegman.com.ar/img/maxi.webp">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2310131a'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='30' fill='%237c8cff'>BS</text></svg>">
@@ -56,12 +57,12 @@
   @media (max-width: 860px) { .hero { padding-top: 48px; } .hero .wrap { grid-template-columns: 1fr; gap: 40px; } .foto { max-width: 340px; } .foto .chip { left: 12px; } }
 
   .datos { border-block: 1px solid var(--line); }
-  .datos .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .datos .wrap { display: grid; grid-template-columns: repeat(5, 1fr); }
   .dato { padding: 28px 20px; border-left: 1px solid var(--line); }
   .dato:first-child { border-left: 0; padding-left: 0; }
   .dato b { display: block; font-size: 32px; letter-spacing: -.02em; line-height: 1.1; }
   .dato span { color: var(--muted); font-size: 15px; }
-  @media (max-width: 720px) { .datos .wrap { grid-template-columns: 1fr 1fr; } .dato { border-left: 0; padding: 20px 0; } }
+  @media (max-width: 900px) { .datos .wrap { grid-template-columns: 1fr 1fr; } .dato { border-left: 0; padding: 20px 0; } }
 
   section.bloque { padding: 96px 0 0; }
   .titulo { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 36px; }
@@ -78,6 +79,13 @@
   .proyecto h3 { margin: 0; font-size: 21px; letter-spacing: -.02em; display: flex; justify-content: space-between; gap: 12px; }
   .proyecto h3 .mono { color: var(--accent); font-weight: 400; }
   .proyecto p { margin: 0; color: var(--muted); font-size: 16px; }
+  .redes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .redes a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; font-size: 14.5px; color: var(--fg); background: var(--panel); transition: border-color .15s; }
+  .redes a:hover { border-color: var(--accent); }
+  .redes a b { font-weight: 700; }
+  .redes a span { color: var(--muted); }
+  .ig-dato { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; color: var(--muted); }
+  .ig-dato b { color: var(--fg); font-weight: 700; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .tags span { font-family: var(--mono); font-size: 12px; color: #c7cde0; background: #1b2130; border: 1px solid var(--line); padding: 3px 8px; border-radius: 6px; }
   .proyecto.grande { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; }
@@ -115,18 +123,36 @@
   footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+  .btn.wa { background: #25d366; color: #06210f; border-color: #25d366; font-weight: 700; box-shadow: 0 0 0 0 rgba(37,211,102,.5); animation: wa-pulso 2.4s infinite; }
+  .btn.wa:hover { background: #3ee07a; }
+  @keyframes wa-pulso { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.45); } 70% { box-shadow: 0 0 0 12px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+  .wa-flotante { position: fixed; right: max(20px, env(safe-area-inset-right, 0px)); bottom: max(20px, env(safe-area-inset-bottom, 0px)); z-index: 50; width: 60px; height: 60px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 12px 30px -8px rgba(0,0,0,.6); animation: wa-pulso 2.4s infinite; transition: transform .15s; }
+  .wa-flotante:hover { transform: scale(1.07); }
+  .wa-flotante svg { width: 32px; height: 32px; }
+  @media (max-width: 720px) { nav .btn.primary { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .btn.wa, .wa-flotante { animation: none; } }
+  .paso h3 a { white-space: nowrap; }
+  .condiciones { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .condiciones li { border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 6px 12px; font-size: 14.5px; color: var(--fg); }
+  .ia-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .ia-dato { background: linear-gradient(135deg, #1a1f30, var(--panel)); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
+  .ia-dato b { display: block; font-size: 36px; letter-spacing: -.03em; line-height: 1.1; color: var(--accent); }
+  .ia-dato span { color: var(--muted); }
+  @media (max-width: 760px) { .ia-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#inicio">Brian <span>Stegman</span></a>
+    <a class="logo" href="#inicio">Maxi <span>Stegman</span></a>
     <nav>
       <a href="#proyectos">Proyectos</a>
+      <a href="/alta-gama/">Alta Gama por dentro</a>
       <a href="#experiencia">Experiencia</a>
       <a href="#stack">Tecnologías</a>
-      <a class="btn primary" href="/CV-Brian-Stegman.pdf" download>Descargar CV</a>
+      <a class="btn wa" href="https://wa.me/5491127696975?text=Hola%20Maxi%2C%20vi%20tu%20portfolio%20y%20quer%C3%ADa%20consultarte" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>WhatsApp</a>
+      <a class="btn primary" href="/CV-Maxi-Stegman.pdf" download>Descargar CV</a>
     </nav>
   </div>
 </header>
@@ -139,14 +165,20 @@
         <h1>Desarrollador <em>Full Stack</em> que pone sistemas en producción.</h1>
         <p class="lead">Trabajé en Capgemini y Quares IT Solutions. Hoy desarrollo y mantengo mi propia plataforma de sitios y tiendas online, con integraciones de WhatsApp, Instagram e inteligencia artificial.</p>
         <div class="acciones">
-          <a class="btn primary" href="/CV-Brian-Stegman.pdf" download>Descargar CV (PDF)</a>
+          <a class="btn primary" href="/CV-Maxi-Stegman.pdf" download>Descargar CV (PDF)</a>
           <a class="btn" href="#proyectos">Ver proyectos</a>
           <a class="btn" href="mailto:stegmanmaxi@gmail.com">stegmanmaxi@gmail.com</a>
         </div>
+        <div class="redes">
+          <a href="https://www.instagram.com/maxistegman.digital/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><b>@maxistegman.digital</b><span>11 mil</span></a>
+          <a href="https://www.facebook.com/MaxiStegman/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.9-4 4.4V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6Z"/></svg><b>Maxi Stegman</b><span>5.111</span></a>
+          <a href="https://x.com/MaxiStegman" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.2l-7 8 8.2 10h-6.4l-5-6.2L5 21H1.8l7.5-8.6L1.4 3h6.6l4.5 5.7L17.8 3Zm-1.1 16.1h1.8L7.4 4.8H5.5l11.2 14.3Z"/></svg><b>@MaxiStegman</b></a>
+          <a href="https://github.com/bmsteg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg><b>GitHub</b><span>bmsteg</span></a>
+        </div>
       </div>
       <div class="foto">
-        <img src="/img/maxi.webp" alt="Foto de Brian Stegman" width="480" height="600">
-        <div class="chip"><b>Grand Bourg, Buenos Aires</b><span class="mono">Next.js · TypeScript · Node.js</span></div>
+        <img src="/img/maxi.webp" alt="Foto de Maxi Stegman" width="480" height="600">
+        <div class="chip"><b>Buenos Aires, Zona Norte</b><span class="mono">Next.js · TypeScript · Node.js</span></div>
       </div>
     </div>
   </section>
@@ -156,7 +188,8 @@
       <div class="dato"><b>+10 años</b><span>programando</span></div>
       <div class="dato"><b>140k</b><span>líneas de TypeScript en mi plataforma</span></div>
       <div class="dato"><b>+1.200</b><span>tests automáticos</span></div>
-      <div class="dato"><b>4</b><span>sitios en producción</span></div>
+      <div class="dato"><b>+500</b><span>sitios publicados desde 2016</span></div>
+      <div class="dato"><b>3</b><span>VPS activos con Docker y Ubuntu</span></div>
     </div>
   </div>
 
@@ -167,11 +200,12 @@
         <p>Todos están en línea: podés entrar, navegar la tienda y probar el carrito.</p>
       </div>
       <div class="proyectos">
-        <a class="proyecto grande" href="https://altagama.com.ar" target="_blank" rel="noopener">
+        <a class="proyecto grande" href="/alta-gama/">
           <div class="captura"><img src="/img/altagama.webp" alt="Portada de Alta Gama" loading="lazy"></div>
           <div class="cuerpo">
             <span class="mono eyebrow">Proyecto propio · Plataforma SaaS</span>
-            <h3>Alta Gama <span class="mono">altagama.com.ar ↗</span></h3>
+            <h3>Alta Gama <span class="mono">ver cómo está hecha →</span></h3>
+            <span class="ig-dato"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><b>@altagama.marketing</b> · 95,3 mil seguidores</span>
             <p>Plataforma multi-sitio: desde una sola base de código genera la web, la tienda y el panel de gestión de cada negocio, cada uno con su dominio.</p>
             <ul>
               <li>Pedidos, pagos, catálogo con variantes y editor de páginas por bloques.</li>
@@ -181,28 +215,63 @@
             <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Drizzle</span><span>Tailwind</span><span>Docker</span></div>
           </div>
         </a>
-        <a class="proyecto" href="https://akanesushi.com.ar" target="_blank" rel="noopener">
+        <a class="proyecto" href="/akane-sushi/">
           <div class="captura"><img src="/img/akanesushi.webp" alt="Carta online de Akane Sushi" loading="lazy"></div>
           <div class="cuerpo">
-            <h3>Akane Sushi <span class="mono">↗</span></h3>
+            <h3>Akane Sushi <span class="mono">ver el proyecto →</span></h3>
+            <span class="ig-dato"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><b>@akanesushi.gb</b></span>
             <p>Carta online de un restaurante con pedidos directos a WhatsApp, horarios y promos del día.</p>
             <div class="tags"><span>Cliente real</span><span>Pedidos</span><span>WhatsApp</span></div>
           </div>
         </a>
-        <a class="proyecto" href="https://goldacademia.com.ar" target="_blank" rel="noopener">
+        <a class="proyecto" href="/gold-academia/">
           <div class="captura"><img src="/img/goldacademia.webp" alt="Sitio de Gold Academia" loading="lazy"></div>
           <div class="cuerpo">
-            <h3>Gold Academia <span class="mono">↗</span></h3>
+            <h3>Gold Academia <span class="mono">ver el proyecto →</span></h3>
+            <span class="ig-dato"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><b>@goldacademia_</b></span>
             <p>Academia de belleza con cursos, inscripciones y tienda online de más de 100 productos.</p>
             <div class="tags"><span>Cliente real</span><span>E-commerce</span><span>Cursos</span></div>
           </div>
         </a>
-        <a class="proyecto" href="https://nuevadermo.com.ar" target="_blank" rel="noopener">
-          <div class="captura"><img src="/img/nuevadermo.webp" alt="Sitio de Nueva Dermo" loading="lazy"></div>
+        <a class="proyecto" href="/nueva-dermo/">
+          <div class="captura"><img src="/img/nuevadermo.webp?v=3" alt="Sitio de Nueva Dermo" loading="lazy"></div>
           <div class="cuerpo">
-            <h3>Nueva Dermo <span class="mono">↗</span></h3>
-            <p>Academia de estética propia: sitio, tienda, páginas de cursos y certificados con código QR verificable.</p>
-            <div class="tags"><span>Proyecto propio</span><span>Tienda</span><span>Certificados QR</span></div>
+            <h3>Nueva Dermo <span class="mono">ver el proyecto →</span></h3>
+            <span class="ig-dato"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><b>@nuevadermo</b> · 62,3 mil seguidores</span>
+            <p>Plataforma de cursos de estética hecha desde cero: clases en video (HLS), más de 50 cursos, tienda con carrito, páginas por servicio, certificados con código QR verificable y panel de administración.</p>
+            <div class="tags"><span>Proyecto propio</span><span>PHP</span><span>MongoDB</span><span>Video HLS</span></div>
+          </div>
+        </a>
+        <a class="proyecto" href="https://selectpadel.icom.ar" target="_blank" rel="noopener">
+          <div class="captura"><img src="/img/selectpadel.webp" alt="Sitio de Select Padel" loading="lazy"></div>
+          <div class="cuerpo">
+            <h3>Select Padel <span class="mono">selectpadel.icom.ar ↗</span></h3>
+            <p>Tienda de paletas de pádel con catálogo por marca y nivel, fichas con variantes y carrito.</p>
+            <div class="tags"><span>E-commerce</span><span>Variantes</span></div>
+          </div>
+        </a>
+        <a class="proyecto" href="https://modocrack.icom.ar" target="_blank" rel="noopener">
+          <div class="captura"><img src="/img/modocrack.webp" alt="Sitio de Modo Crack" loading="lazy"></div>
+          <div class="cuerpo">
+            <h3>Modo Crack <span class="mono">modocrack.icom.ar ↗</span></h3>
+            <p>Producto de entrenamiento de fútbol en casa: landing de venta, curso online y tienda.</p>
+            <div class="tags"><span>Landing</span><span>Cursos</span></div>
+          </div>
+        </a>
+        <a class="proyecto" href="https://dentalglow.icom.ar" target="_blank" rel="noopener">
+          <div class="captura"><img src="/img/dentalglow.webp" alt="Sitio de DentalGlow" loading="lazy"></div>
+          <div class="cuerpo">
+            <h3>DentalGlow <span class="mono">dentalglow.icom.ar ↗</span></h3>
+            <p>Marca de cepillos dentales con página de producto, accesorios y compra directa.</p>
+            <div class="tags"><span>Producto único</span><span>Tienda</span></div>
+          </div>
+        </a>
+        <a class="proyecto" href="https://nexoinmobiliaria.icom.ar" target="_blank" rel="noopener">
+          <div class="captura"><img src="/img/nexoinmobiliaria.webp" alt="Sitio de Nexo Inmobiliaria" loading="lazy"></div>
+          <div class="cuerpo">
+            <h3>Nexo Inmobiliaria <span class="mono">nexoinmobiliaria.icom.ar ↗</span></h3>
+            <p>Inmobiliaria con buscador de propiedades por operación, tipo y zona, y fichas completas.</p>
+            <div class="tags"><span>Inmobiliaria</span><span>Buscador</span></div>
           </div>
         </a>
         <div class="proyecto">
@@ -217,14 +286,41 @@
     </div>
   </section>
 
+  <section class="bloque" style="padding-top:40px">
+    <div class="wrap">
+      <a class="proyecto" href="/clientes/" style="flex-direction:row;align-items:center;gap:20px;padding:22px 26px">
+        <div class="cuerpo" style="padding:0"><span class="mono eyebrow">Historial · Alta Gama</span><h3>Clientes 2021–2022 <span class="mono">ver los sitios →</span></h3><p>Diez tiendas de clientes de la primera etapa de Alta Gama, recuperadas de los respaldos y publicadas de nuevo.</p></div>
+      </a>
+    </div>
+  </section>
+
+  <section class="bloque" id="ia">
+    <div class="wrap">
+      <div class="titulo">
+        <div><span class="mono eyebrow">Cómo trabajo</span><h2>Desarrollo con agentes de IA, todos los días</h2></div>
+        <p>Hace más de dos años que programo con herramientas de IA de forma continua: desde las primeras versiones de Cursor hasta hoy, que trabajo 100 % con Claude Code.</p>
+      </div>
+      <div class="ia-grid">
+        <div class="ia-dato"><b>+2 años</b><span>de uso diario de herramientas de IA para programar</span></div>
+        <div class="ia-dato"><b>+1.000 h</b><span>de agentes de IA trabajando en proyectos reales</span></div>
+        <div class="ia-dato"><b>100 %</b><span>de mi desarrollo actual vía Claude Code</span></div>
+      </div>
+      <div class="stack" style="margin-top:16px">
+        <div class="grupo"><h3>agentes</h3><div class="tags"><span>Claude Code</span><span>Codex</span><span>Cursor</span><span>Subagentes en paralelo</span></div></div>
+        <div class="grupo"><h3>orquestación</h3><div class="tags"><span>herdr</span><span>Harness de agentes</span><span>MCP</span><span>Hooks</span><span>Skills</span></div></div>
+        <div class="grupo"><h3>método</h3><div class="tags"><span>Diseño primero</span><span>Tests antes de publicar</span><span>Revisión de cada cambio</span><span>Releases con vuelta atrás</span></div></div>
+      </div>
+    </div>
+  </section>
+
   <section class="bloque" id="experiencia">
     <div class="wrap">
       <div class="titulo"><div><span class="mono eyebrow">Experiencia</span><h2>Dónde trabajé</h2></div></div>
       <div class="linea">
         <div class="paso"><div class="cuando mono"><b>Alta Gama</b>2016 – hoy</div><div><h3>Desarrollador Full Stack · Proyecto propio<a href="https://altagama.com.ar" target="_blank" rel="noopener">altagama.com.ar ↗</a></h3><p>Diseño, desarrollo y opero la plataforma completa: frontend, backend, base de datos, servidores y despliegues.</p></div></div>
-        <div class="paso"><div class="cuando mono"><b>Quares IT Solutions</b>2016 – 2018</div><div><h3>Desarrollador Web · PHP y .NET</h3><p>Sitios y aplicaciones web a medida para clientes de la empresa, en equipo con analistas y diseñadores.</p></div></div>
-        <div class="paso"><div class="cuando mono"><b>Capgemini</b>2013 – 2016</div><div><h3>Desarrollador .NET · C#</h3><p>Aplicaciones web en .NET para clientes corporativos de la consultora.</p></div></div>
-        <div class="paso"><div class="cuando mono"><b>Tu Sitio Ya</b>2012 – 2013</div><div><h3>Desarrollador PHP y Web</h3><p>Sitios y aplicaciones web en PHP, posicionamiento y mantenimiento.</p></div></div>
+        <div class="paso"><div class="cuando mono"><b>Quares IT Solutions</b>2016 – 2018</div><div><h3>Desarrollador Web · PHP y .NET<a href="https://quaresitsolutions.com" target="_blank" rel="noopener">quaresitsolutions.com ↗</a></h3><p>Sitios y aplicaciones web a medida para clientes de la empresa, en equipo con analistas y diseñadores.</p></div></div>
+        <div class="paso"><div class="cuando mono"><b>Capgemini</b>2013 – 2016</div><div><h3>Desarrollador .NET · C#<a href="https://capgemini.com" target="_blank" rel="noopener">capgemini.com ↗</a></h3><p>Aplicaciones web en .NET para clientes corporativos de la consultora.</p></div></div>
+        <div class="paso"><div class="cuando mono"><b>Tu Sitio Ya</b>2012 – 2013</div><div><h3>Desarrollador PHP y Web<a href="https://tusitioya.com.ar" target="_blank" rel="noopener">tusitioya.com.ar ↗</a></h3><p>Sitios y aplicaciones web en PHP, posicionamiento y mantenimiento.</p></div></div>
       </div>
     </div>
   </section>
@@ -233,12 +329,12 @@
     <div class="wrap">
       <div class="titulo"><div><span class="mono eyebrow">Tecnologías</span><h2>Con qué trabajo</h2></div></div>
       <div class="stack">
-        <div class="grupo"><h3>frontend</h3><div class="tags"><span>React</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>Tailwind</span><span>HTML</span><span>CSS</span></div></div>
-        <div class="grupo"><h3>backend</h3><div class="tags"><span>Node.js</span><span>PHP</span><span>C# / .NET</span><span>Java</span><span>APIs REST</span><span>Webhooks</span></div></div>
+        <div class="grupo"><h3>frontend</h3><div class="tags"><span>React</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>Tailwind</span><span>HTML</span><span>CSS</span><span>Vite</span><span>PWA</span><span>jQuery</span><span>Bootstrap</span><span>WordPress</span></div></div>
+        <div class="grupo"><h3>backend</h3><div class="tags"><span>Node.js</span><span>PHP</span><span>C# / .NET</span><span>Java</span><span>APIs REST</span><span>Webhooks</span><span>Python</span><span>Express</span><span>Mercado Pago API</span><span>WhatsApp Business API</span><span>Instagram Graph API</span></div></div>
         <div class="grupo"><h3>datos</h3><div class="tags"><span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span><span>SQL Server</span><span>Drizzle ORM</span></div></div>
-        <div class="grupo"><h3>infraestructura</h3><div class="tags"><span>Linux</span><span>Docker</span><span>Caddy</span><span>Nginx</span><span>Cloudflare</span><span>Git</span></div></div>
-        <div class="grupo"><h3>inteligencia artificial</h3><div class="tags"><span>Claude</span><span>DeepSeek</span><span>Bots</span><span>Programación con IA</span></div></div>
-        <div class="grupo"><h3>calidad</h3><div class="tags"><span>Tests automáticos</span><span>ESLint</span><span>TypeScript estricto</span><span>CI / releases</span></div></div>
+        <div class="grupo"><h3>infraestructura y nube</h3><div class="tags"><span>Ubuntu</span><span>Linux</span><span>Docker</span><span>Docker Compose</span><span>Contabo</span><span>Vultr</span><span>AWS (S3, EC2)</span><span>Cloudflare</span><span>Cloudflare R2</span><span>Nginx</span><span>Caddy</span><span>systemd</span><span>WireGuard</span><span>Git</span><span>GitHub Actions</span></div></div>
+        <div class="grupo"><h3>inteligencia artificial</h3><div class="tags"><span>Claude</span><span>DeepSeek</span><span>Bots</span><span>Programación con IA</span><span>OpenAI / GPT</span><span>Gemini</span><span>ElevenLabs</span><span>Agentes con herramientas</span></div></div>
+        <div class="grupo"><h3>calidad</h3><div class="tags"><span>Tests automáticos</span><span>ESLint</span><span>TypeScript estricto</span><span>CI / releases</span><span>Vitest</span><span>Playwright</span><span>ShellCheck</span></div></div>
       </div>
     </div>
   </section>
@@ -247,17 +343,24 @@
     <div class="wrap">
       <div>
         <h2>¿Hablamos?</h2>
-        <p>Estoy buscando un puesto como desarrollador, remoto o presencial.</p>
+        <p>Estoy buscando un puesto como desarrollador.</p>
+        <ul class="condiciones">
+          <li>Remoto o presencial</li>
+          <li>Relación de dependencia o freelance</li>
+          <li>Disponibilidad full-time</li>
+          <li>Inglés fluido, conversacional y técnico</li>
+        </ul>
       </div>
       <div class="canales">
         <a href="mailto:stegmanmaxi@gmail.com"><span class="mono">email</span>stegmanmaxi@gmail.com</a>
-        <a href="https://wa.me/5491169641515" target="_blank" rel="noopener"><span class="mono">whatsapp</span>+54 11 6964-1515</a>
-        <a href="/CV-Brian-Stegman.pdf" download><span class="mono">cv</span>Descargar en PDF</a>
+        <a href="https://wa.me/5491127696975" target="_blank" rel="noopener"><span class="mono">whatsapp</span>+54 11 2769-6975</a>
+        <a href="/CV-Maxi-Stegman.pdf" download><span class="mono">cv</span>Descargar en PDF</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Brian Stegman</span><span class="mono">maxistegman.com.ar</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Maxi Stegman</span><span class="mono">maxistegman.com.ar</span></div></footer>
+<a class="wa-flotante" href="https://wa.me/5491127696975?text=Hola%20Maxi%2C%20vi%20tu%20portfolio%20y%20quer%C3%ADa%20consultarte" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg></a>
 </body>
 </html>

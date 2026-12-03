@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maxistegman.com.ar/sitemap.xml

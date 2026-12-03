@@ -1,0 +1,10 @@
+{
+ "estilo": "Fotografía de producto tecnológica, hiperrealista, estilo portfolio de desarrollador: fondo oscuro azul noche (#0c0e13) con luz suave de acento violeta (#7c8cff) y verde menta (#45d4a6), reflejos sutiles, profundidad de campo, composición limpia con aire. Sin logos de marcas reales ni texto legible salvo el que se pida.",
+ "tamano": [1536, 960],
+ "imagenes": [
+  {
+   "nombre": "jarvis",
+   "prompt": "Un celular Android moderno apoyado en un escritorio, en primer plano y algo inclinado, con la pantalla encendida mostrando una app de control remoto en modo oscuro: botones grandes en tarjetas redondeadas (íconos genéricos de pantalla, carpeta, terminal y apagado) y la palabra «Jarvis» arriba. Detrás, desenfocada, una notebook abierta con código en un editor oscuro y una ventana de terminal; entre el celular y la notebook, una línea de luz fina que sugiere la conexión entre los dos. Junto al celular, la pequeña figura del robot verde de Android como un muñequito de escritorio."
+  }
+ ]
+}
