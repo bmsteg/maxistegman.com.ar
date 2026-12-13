@@ -192,6 +192,21 @@
   nav > .btn.wa { font-size: 0; gap: 0; padding: 10px 12px; }
   nav > .btn.wa svg { width: 20px; height: 20px; }
   @media (max-width: 1100px) { nav > a:not(.btn) { display: none; } }
+  .gens { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; counter-reset: g; }
+  .gens li { position: relative; display: grid; gap: 4px; align-content: start; padding: 20px 18px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); counter-increment: g; }
+  .gens li::before { content: counter(g); position: absolute; top: -12px; left: 16px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #232a38; color: var(--fg); font-weight: 700; font-size: 13px; }
+  .gens li .mono { color: var(--muted); font-size: 13px; }
+  .gens li b { font-size: 17px; letter-spacing: -.01em; }
+  .gens li span:last-child { color: var(--muted); font-size: 14.5px; line-height: 1.45; }
+  .gens li.hoy { border-color: #6d3fd6; background: linear-gradient(160deg, rgba(124,58,237,.22), rgba(217,18,63,.1)), var(--panel); }
+  .gens li.hoy::before { background: linear-gradient(90deg, #6d28d9, #d9123f); }
+  .panel img { aspect-ratio: 16/11; }
+  .portada img { display: block; width: 100%; height: auto; }
+  @media (max-width: 860px) { .gens { grid-template-columns: 1fr 1fr; row-gap: 24px; } }
+  @media (max-width: 520px) { .gens { grid-template-columns: 1fr; } }
+  nav > .btn.li { background: #0a66c2; border-color: #0a66c2; color: #fff; font-size: 0; gap: 0; padding: 10px 12px; }
+  nav > .btn.li:hover { background: #1877d4; }
+  nav > .btn.li svg { width: 20px; height: 20px; }
 </style>
 
 
@@ -206,8 +221,9 @@
 <a href="#panel">Admin panel</a>
 <a href="#jarvis">Jarvis</a>
 <a href="#arquitectura">Architecture</a>
-<a href="#herramientas">Tools</a>
+<a href="#sitios">Systems</a>
 <a class="btn wa" href="https://wa.me/5491127696975?text=Hi%20Maxi%2C%20I%20saw%20your%20portfolio%20and%20wanted%20to%20get%20in%20touch" rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" height="18" viewbox="0 0 24 24" width="18"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"></path></svg>WhatsApp</a>
+<a aria-label="LinkedIn" class="btn li" href="https://www.linkedin.com/in/maxistegman/" rel="noopener" target="_blank" title="LinkedIn"><svg aria-hidden="true" class="lu" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"></path></svg>LinkedIn</a>
 <div aria-label="Language" class="idiomas"><a href="/alta-gama/" lang="es">ES</a><a aria-current="page" href="/en/alta-gama/" lang="en">EN</a><a href="/pt/alta-gama/" lang="pt">PT</a></div>
 <details class="cv-menu"><summary class="btn primary"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path> <polyline points="7 10 12 15 17 10"></polyline> <line x1="12" x2="12" y1="15" y2="3"></line> </svg>Download CV<svg aria-hidden="true" class="lu cv-flecha" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="m6 9 6 6 6-6"></path> </svg></summary><div class="cv-opciones"><a download="" href="/CV-Maxi-Stegman.pdf"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path> <path d="M14 2v4a2 2 0 0 0 2 2h4"></path> <path d="M10 9H8"></path> <path d="M16 13H8"></path> <path d="M16 17H8"></path> </svg><span><b>CV in Spanish</b><small>Visual version · PDF</small></span></a><a download="" href="/CV-Maxi-Stegman-EN.pdf"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="m5 8 6 6"></path> <path d="m4 14 6-6 2-3"></path> <path d="M2 5h12"></path> <path d="M7 2h1"></path> <path d="m22 22-5-10-5 10"></path> <path d="M14 18h6"></path> </svg><span><b>CV in English</b><small>International version · PDF</small></span></a></div></details>
 </nav>
@@ -218,25 +234,26 @@
 <div class="wrap">
 <a class="mono eyebrow" href="/en/" style="text-decoration:none">← Back to portfolio</a>
 <h1>Alta Gama, <em>inside</em>.</h1>
-<p class="lead">A single platform that gives every business its own website, online store and automated sales over WhatsApp and Instagram. I designed it, built it and run it myself: from code to servers, and from the customer's first message to the sale.</p>
-<div class="acciones"><a class="btn primary" href="https://altagama.com.ar" rel="noopener" target="_blank">Visit altagama.com.ar ↗</a> <a class="btn" href="#sitios">See live sites</a></div>
-<div class="portada"><img alt="altagama.com.ar home page" height="600" src="/img/altagama.webp" width="960"/></div>
+<p class="lead">A SaaS platform that builds and runs businesses: website, store, management system and AI-powered support on WhatsApp and Instagram. I conceived it and I have been building and running it since 2013: from the code to the servers, and from the customer's first message to the sale.</p>
+<div class="acciones"><a class="btn primary" href="https://altagama.com.ar" rel="noopener" target="_blank">Visit altagama.com.ar ↗</a>
+<a class="btn" href="#sitios">See the 14 systems</a></div>
+<div class="portada"><img alt="Alta Gama home page, with Jarvis" height="750" src="/img/ag/inicio.webp" width="1200"/></div>
 </div>
 </section>
 <div class="datos">
 <div class="wrap">
-<div class="dato"><b>8×</b><span>lower AI cost per request</span></div>
-<div class="dato"><b>1,200+</b><span>automated tests</span></div>
-<div class="dato"><b>8</b><span>sites in production</span></div>
-<div class="dato"><b>1</b><span>codebase for all of them</span></div>
+<div class="dato"><b>95.3K</b><span>Instagram followers</span></div>
+<div class="dato"><b>228</b><span>sample sites</span></div>
+<div class="dato"><b>14</b><span>industry systems</span></div>
+<div class="dato"><b>2,000+</b><span>flyer designs</span></div>
 </div>
 </div>
 <section class="bloque" id="modelo">
 <div class="wrap angosto texto">
 <span class="mono eyebrow">The model</span>
 <h2>Every business gets its own. The code is shared.</h2>
-<p>A restaurant, an academy, a real estate agency and a padel shop have nothing in common. Yet they all need the same things: <b>a professional-looking website, a catalog they can sell from and someone to answer messages</b>.</p>
-<p>Instead of building a different site for each client, Alta Gama is <b>a multi-tenant platform</b>: each client is an account with its own domain (like <b>akanesushi.com.ar</b> or <b>goldacademia.com.ar</b>), its own colors, content and catalog. When a visitor arrives, the server looks at the domain, knows which business it belongs to and renders that business's site with its data.</p>
+<p>A beauty salon, an academy, a real estate agency and a hardware store have nothing in common. But they all need the same thing: <b>a website that looks professional, a catalog that can sell and someone who answers the messages</b>.</p>
+<p>Instead of building a different site for each client, Alta Gama is <b>a multi-tenant platform</b>: each client is an account with its own domain (or a free subdomain, like <b>demoag-solyspa.icom.ar</b>), its colors, its content and its catalog. When a visit arrives, the server looks at the domain, knows which business it is and builds its site with its data.</p>
 <p>For the client, it's their site. For me, every improvement I make reaches every business at once, with a single release.</p>
 </div>
 <div class="wrap">
@@ -248,6 +265,21 @@
 <div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <circle cx="18" cy="5" r="3"></circle> <circle cx="6" cy="12" r="3"></circle> <circle cx="18" cy="19" r="3"></circle> <line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line> <line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line> </svg>Their social media</span><h3>WhatsApp and Instagram connected</h3><p>The owner connects their accounts from the panel and the platform receives messages, replies and publishes.</p></div>
 <div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M12 8V4H8"></path> <rect height="12" rx="2" width="16" x="4" y="8"></rect> <path d="M2 14h2"></path> <path d="M20 14h2"></path> <path d="M15 13v2"></path> <path d="M9 13v2"></path> </svg>Their assistant</span><h3>Jarvis, the AI assistant</h3><p>Inside the panel, the owner asks for changes in plain language (“add this product”, “change the opening hours”) and Jarvis does them.</p></div>
 </div>
+</div>
+</section>
+<section class="bloque" id="historia">
+<div class="wrap angosto texto">
+<span class="mono eyebrow">History</span>
+<h2>Four generations since 2013</h2>
+<p>Alta Gama was born as altagama.net and I rebuilt it every time the business or the technology called for it. Every jump was made with the clients on board, with zero downtime.</p>
+</div>
+<div class="wrap">
+<ol class="gens">
+<li><span class="mono">2013 – 2018</span><b>Plain PHP and MySQL</b><span>The first client websites and stores, built by hand.</span></li>
+<li><span class="mono">2018 – 2023</span><b>PHP, Laravel and MongoDB</b><span>More clients, admin panels and the first automations.</span></li>
+<li><span class="mono">2023 – 2026</span><b>Next.js, React and TypeScript</b><span>With the rise of AI: Node.js, PostgreSQL and the first agents.</span></li>
+<li class="hoy"><span class="mono">Today</span><b>Complete rewrite to a custom in-house core</b><span>Built from scratch, faster and simpler to maintain, with Jarvis built in.</span></li>
+</ol>
 </div>
 </section>
 <section class="bloque" id="ventas">
@@ -269,18 +301,18 @@
 </section>
 <section class="bloque" id="panel">
 <div class="wrap angosto texto">
-<span class="mono eyebrow">Inside the panel</span>
+<span class="mono eyebrow">The system inside</span>
 <h2>What the business owner sees</h2>
-<p>Real screenshots of Gold Academia's panel. Everything is designed to be used from a phone.</p>
+<p>Real screenshots from one of the demos: <b>Sol y Spa</b>, a beauty salon. Each industry has its own system, with its own screens and its own words, and everything also works on mobile.</p>
 </div>
 <div class="wrap">
 <div class="panel">
-<figure><img alt="Admin panel home" loading="lazy" src="/img/panel/inicio.webp"/><figcaption><b>Panel home</b>Content, sales and business operations in one place.</figcaption></figure>
-<figure><img alt="Product list" loading="lazy" src="/img/panel/productos.webp"/><figcaption><b>Catalog</b>107 products with photos, categories, prices and status.</figcaption></figure>
-<figure><img alt="Jarvis editing a product" loading="lazy" src="/img/panel/jarvis-producto.webp"/><figcaption><b>Jarvis editing a product</b>Shortcuts or plain-language requests, by text or voice.</figcaption></figure>
-<figure><img alt="Jarvis open on the public website" loading="lazy" src="/img/panel/jarvis-sitio.webp"/><figcaption><b>Jarvis on the website</b>Chat history and today's tasks: pending orders, missing data.</figcaption></figure>
-<figure><img alt="Catalog for Meta and Google" loading="lazy" src="/img/panel/feeds.webp"/><figcaption><b>Sell on social media and Google</b>Automatic catalog feeds for Meta Commerce and Google Merchant.</figcaption></figure>
-<a class="probar" href="https://wa.me/5491127696975?text=Hi%20Maxi%2C%20I%20saw%20your%20portfolio%20and%20wanted%20to%20get%20in%20touch" rel="noopener" target="_blank"><span class="mono">Free</span><h3>Want to try it for free?</h3><p>Send me a WhatsApp message at <b>+54 11 2769-6975</b> and we'll go over it together.</p><span class="btn wa">Message me on WhatsApp</span></a>
+<figure><img alt="Business overview" loading="lazy" src="/img/ag/demo/solyspa-resumen-v6.webp"/><figcaption><b>Business overview</b>Requests, customers, schedule and what is still to be collected, with direct access to Jarvis.</figcaption></figure>
+<figure><img alt="Schedule board" loading="lazy" src="/img/ag/demo/solyspa-tablero-v5.webp"/><figcaption><b>Schedule board</b>Each booking moves to the next stage with one tap: new, to be arranged, confirmed, done.</figcaption></figure>
+<figure><img alt="Customers and CRM" loading="lazy" src="/img/ag/demo/solyspa-crm-v6.webp"/><figcaption><b>Customers · CRM</b>Editable sheet with each customer's source, stage and owner.</figcaption></figure>
+<figure><img alt="Order form" loading="lazy" src="/img/ag/demo/solyspa-pedido-v6.webp"/><figcaption><b>The customer's order</b>The customer picks the service and Jarvis helps fill in what is missing.</figcaption></figure>
+<figure><img alt="Jarvis serving on the website" loading="lazy" src="/img/ag/demo/solyspa-jarvis-v5.webp"/><figcaption><b>Jarvis on the website</b>Answers questions, recommends services and leaves the order ready for the team.</figcaption></figure>
+<figure><img alt="Published services" loading="lazy" src="/img/ag/demo/solyspa-servicios-v7.webp"/><figcaption><b>Services and prices</b>The catalog the owner loads in the panel, published on their website.</figcaption></figure>
 </div>
 </div>
 </section>
@@ -299,10 +331,10 @@
 <div class="pedido"><q>Raise the kit's price by 10% and set up a weekend promo.</q><span>finds the product → changes the price → creates the promo</span></div>
 </div>
 </div>
-<figure><img alt="Jarvis open on Gold Academia's website" loading="lazy" src="/img/panel/jarvis-sitio.webp"/><figcaption>Jarvis open on Gold Academia's live website: chat history and today's tasks.</figcaption></figure>
+<figure><img alt="Jarvis, Alta Gama's assistant" loading="lazy" src="/img/ag/jarvis-asistente.webp"/><figcaption>Jarvis, Alta Gama's assistant: it serves both the business's customers and the owner, on WhatsApp or from the panel.</figcaption></figure>
 </div>
 <div class="cifras">
-<div class="cifra"><b>58</b><span>connected functions: catalog, orders, pages, WhatsApp, content, finance and scheduling.</span></div>
+<div class="cifra"><b>WhatsApp</b><span>the owner writes to it like to an employee, including voice notes and photos of price lists.</span></div>
 <div class="cifra"><b>Chains</b><span>uses one function's result to decide the next, within the same request.</span></div>
 <div class="cifra"><b>Schedules</b><span>sets up scheduled actions and reminders that run on their own later.</span></div>
 </div>
@@ -325,9 +357,9 @@
 </div>
 <div class="wrap">
 <div class="modelos">
-<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path> <path d="M20 3v4"></path> <path d="M22 5h-4"></path> <path d="M4 17v2"></path> <path d="M5 18H3"></path> </svg>Everyday tasks</span><h3>DeepSeek and open models</h3><p>Conversations, message classification and repetitive tasks at a fraction of the cost.</p></div>
-<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path> <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"></path> <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"></path> <path d="M17.599 6.5a3 3 0 0 0 .399-1.375"></path> <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"></path> <path d="M3.477 10.896a4 4 0 0 1 .585-.396"></path> <path d="M19.938 10.5a4 4 0 0 1 .585.396"></path> <path d="M6 18a4 4 0 0 1-1.967-.516"></path> <path d="M19.967 17.484A4 4 0 0 1 18 18"></path> </svg>Reasoning</span><h3>GPT, Claude and Gemini</h3><p>Planning Jarvis's steps, sales copy and tasks where quality matters more than cost.</p></div>
-<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <rect height="18" rx="2" ry="2" width="18" x="3" y="3"></rect> <circle cx="9" cy="9" r="2"></circle> <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path> </svg>Image and video</span><h3>Gemini, ChatGPT and ElevenLabs</h3><p>Product images and flyers, my own image factory and voice-overs for reels and lessons.</p></div>
+<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path> <path d="M20 3v4"></path> <path d="M22 5h-4"></path> <path d="M4 17v2"></path> <path d="M5 18H3"></path> </svg>Everyday tasks</span><h3>Fast models</h3><p>Classifying messages, deciding what to do and repetitive tasks, in milliseconds and at a fraction of the cost.</p></div>
+<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path> <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"></path> <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"></path> <path d="M17.599 6.5a3 3 0 0 0 .399-1.375"></path> <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"></path> <path d="M3.477 10.896a4 4 0 0 1 .585-.396"></path> <path d="M19.938 10.5a4 4 0 0 1 .585.396"></path> <path d="M6 18a4 4 0 0 1-1.967-.516"></path> <path d="M19.967 17.484A4 4 0 0 1 18 18"></path> </svg>Reasoning</span><h3>Claude</h3><p>Jarvis: plans the steps, uses the system's tools and writes the sales copy where quality matters more than cost.</p></div>
+<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <rect height="18" rx="2" ry="2" width="18" x="3" y="3"></rect> <circle cx="9" cy="9" r="2"></circle> <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path> </svg>Image and video</span><h3>Image, video and voice</h3><p>Flyers and product photos with image generation, AI videos and ElevenLabs voices for reels and voice support.</p></div>
 </div>
 </div>
 </section>
@@ -335,31 +367,31 @@
 <div class="wrap angosto texto">
 <span class="mono eyebrow">Architecture</span>
 <h2>How it's built</h2>
-<p>It's a <b>Next.js app in strict TypeScript</b> on <b>PostgreSQL</b>, running on its own Linux server. Every request goes through these layers:</p>
+<p>It is a <b>proprietary in-house core</b>, server-rendered, on <b>PostgreSQL</b> and its own Linux servers. Every request goes through these layers:</p>
 </div>
 <div class="wrap">
-<div aria-label="Diagram: Cloudflare and Caddy receive the request, the Next.js app resolves it with PostgreSQL and image storage, and connects to Zernio, Mercado Pago and AI models" class="esquema" role="img">
+<div aria-label="Diagram: Cloudflare and Caddy receive the request, the Alta Gama core resolves it with PostgreSQL and image storage, and connects to WhatsApp, Instagram, Mercado Pago and AI models" class="esquema" role="img">
 <div class="capas">
-<div class="capa"><span>the visit</span><div class="cajas"><a class="caja enlace" href="https://akanesushi.com.ar" rel="noopener" target="_blank"><b>akanesushi.com.ar ↗</b><small>restaurant · menu and orders</small></a><a class="caja enlace" href="https://goldacademia.com.ar" rel="noopener" target="_blank"><b>goldacademia.com.ar ↗</b><small>academy · courses and store</small></a><div class="caja"><b>your-business.com.ar · .com</b><small>each client on its own domain</small></div><a class="caja enlace" href="https://selectpadel.icom.ar" rel="noopener" target="_blank"><b>selectpadel.icom.ar ↗</b><small>or a free .icom.ar subdomain</small></a></div></div>
+<div class="capa"><span>the visit</span><div class="cajas"><a class="caja enlace" href="https://altagama.com.ar" rel="noopener" target="_blank"><b>altagama.com.ar ↗</b><small>the platform</small></a><div class="caja"><b>your-business.com.ar · .com</b><small>each client on its own domain</small></div><a class="caja enlace" href="https://demoag-solyspa.icom.ar" rel="noopener" target="_blank"><b>demoag-solyspa.icom.ar ↗</b><small>or a free .icom.ar subdomain</small></a></div></div>
 <div class="flecha">↓</div>
 <div class="capa"><span>edge</span><div class="cajas"><div class="caja"><b>Cloudflare</b><small>DNS, proxy and cache</small></div><div class="caja"><b>Caddy</b><small>automatic HTTPS per domain</small></div></div></div>
 <div class="flecha">↓</div>
-<div class="capa"><span>application</span><div class="cajas"><div class="caja fuerte"><b>Next.js · React · TypeScript</b><small>resolves the business from the domain and renders its site</small></div></div></div>
+<div class="capa"><span>application</span><div class="cajas"><div class="caja fuerte"><b>Alta Gama core</b><small>resolves the business by its domain and builds its site, system and panel</small></div><div class="caja"><b>Jarvis</b><small>AI agent with tools</small></div></div></div>
 <div class="flecha">↓</div>
-<div class="capa"><span>data</span><div class="cajas"><div class="caja"><b>PostgreSQL + Drizzle ORM</b><small>businesses, pages, catalog, orders</small></div><div class="caja"><b>Cloudflare R2</b><small>images and files</small></div></div></div>
+<div class="capa"><span>data</span><div class="cajas"><div class="caja"><b>PostgreSQL</b><small>each business isolated with Row Level Security</small></div><div class="caja"><b>Files and images</b><small>with thumbnails on upload</small></div></div></div>
 <div class="flecha">↕</div>
-<div class="capa"><span>external services</span><div class="cajas"><div class="caja"><b>Zernio</b><small>WhatsApp, Instagram, Facebook</small></div><div class="caja"><b>Mercado Pago</b><small>payments and webhooks</small></div><div class="caja"><b>AI models</b><small>DeepSeek, OpenAI, Gemini</small></div><div class="caja"><b>Email</b><small>Resend</small></div></div></div>
+<div class="capa"><span>external services</span><div class="cajas"><div class="caja"><b>WhatsApp and Instagram</b><small>official APIs via webhooks</small></div><div class="caja"><b>Mercado Pago</b><small>payments and webhooks</small></div><div class="caja"><b>AI models</b><small>Claude and fast models</small></div><div class="caja"><b>Email</b><small>notifications and access</small></div></div></div>
 <div class="flecha">↕</div>
-<div class="capa"><span>content factory</span><div class="cajas"><div class="caja"><b>Remotion · React</b><small>videos and reels in code</small></div><div class="caja"><b>ElevenLabs</b><small>cloned voice-overs</small></div><div class="caja"><b>Image factory</b><small>ChatGPT web + Chrome extension</small></div><div class="caja"><b>Mux · HLS</b><small>lesson streaming</small></div></div></div>
+<div class="capa"><span>content factory</span><div class="cajas"><div class="caja"><b>Remotion · React</b><small>videos and reels in code</small></div><div class="caja"><b>ElevenLabs</b><small>cloned voice-overs</small></div><div class="caja"><b>Image factory</b><small>ChatGPT web + Chrome extension</small></div><div class="caja"><b>AI videos</b><small>faces, outfits and scenes</small></div></div></div>
 </div>
 </div>
 </div>
 <div class="wrap">
 <div class="grilla dos">
-<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path> </svg>Multi-tenant</span><h3>One domain, one business</h3><p>Each request is resolved by host: the app finds the account and every database query is filtered by that business. A client never sees another client's data.</p></div>
-<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <rect height="7" rx="1" width="7" x="14" y="3"></rect> <path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"></path> </svg>Block-based pages</span><h3>Content as data</h3><p>Each page is a list of blocks stored in the database (type, data and items). A static registry decides which component renders each one.</p></div>
-<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path> <path d="m9 12 2 2 4-4"></path> </svg>Quality</span><h3>Nothing ships without passing the checks</h3><p>1,200+ automated tests, ESLint and type checking before every release. Service keys never appear in the code or in the logs.</p></div>
-<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <line x1="6" x2="6" y1="3" y2="15"></line> <circle cx="18" cy="6" r="3"></circle> <circle cx="6" cy="18" r="3"></circle> <path d="M18 9a9 9 0 0 1-9 9"></path> </svg>Releases</span><h3>Deploys with rollback</h3><p>I build off-server, upload the version as a candidate and promote it with a health check. If something fails, it rolls back to the previous one automatically. The scripts are <a href="https://github.com/bmsteg/deploy-con-rollback" rel="noopener" style="color:var(--accent)" target="_blank">on my GitHub</a>.</p></div>
+<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path> </svg>Multi-tenant</span><h3>One domain, one business</h3><p>Each request is resolved by its domain: the system finds the account and the database filters everything by that business with Row Level Security. A client never sees another client's data.</p></div>
+<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <rect height="7" rx="1" width="7" x="14" y="3"></rect> <path d="M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3"></path> </svg>Block-based pages</span><h3>Content as data</h3><p>Each page is a list of blocks stored in the database. 19 blocks and 56 versions that take on each brand's color, font and corners.</p></div>
+<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path> <path d="m9 12 2 2 4-4"></path> </svg>Quality</span><h3>Nothing ships without passing the checks</h3><p>1,200+ automated tests and a full check before every release. Service keys never appear in the code or in the logs.</p></div>
+<div class="tarjeta"><span class="mono"><svg aria-hidden="true" class="lu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> <line x1="6" x2="6" y1="3" y2="15"></line> <circle cx="18" cy="6" r="3"></circle> <circle cx="6" cy="18" r="3"></circle> <path d="M18 9a9 9 0 0 1-9 9"></path> </svg>Releases</span><h3>Deploys with rollback</h3><p>Each version ships with a health check and a prior database backup. If something fails, it rolls back to the previous one in seconds. The scripts are <a href="https://github.com/bmsteg/deploy-con-rollback" rel="noopener" style="color:var(--accent)" target="_blank">on my GitHub</a>.</p></div>
 </div>
 </div>
 </section>
@@ -368,43 +400,47 @@
 <span class="mono eyebrow">Tools</span>
 <h2>What I use every day</h2>
 <p>I choose each tool for the problem it solves. These are the ones I use most at Alta Gama:</p>
-<div class="logos"><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/nextdotjs/e9ecf2" width="22"/>Next.js</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/react/e9ecf2" width="22"/>React</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/typescript/e9ecf2" width="22"/>TypeScript</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/nodedotjs/e9ecf2" width="22"/>Node.js</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/tailwindcss/e9ecf2" width="22"/>Tailwind</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/postgresql/e9ecf2" width="22"/>PostgreSQL</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/drizzle/e9ecf2" width="22"/>Drizzle</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/cloudflare/e9ecf2" width="22"/>Cloudflare</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/caddy/e9ecf2" width="22"/>Caddy</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/linux/e9ecf2" width="22"/>Linux</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/docker/e9ecf2" width="22"/>Docker</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/wireguard/e9ecf2" width="22"/>WireGuard</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/mercadopago/e9ecf2" width="22"/>Mercado Pago</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/whatsapp/e9ecf2" width="22"/>WhatsApp</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/instagram/e9ecf2" width="22"/>Instagram</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/meta/e9ecf2" width="22"/>Meta</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/elevenlabs/e9ecf2" width="22"/>ElevenLabs</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/deepseek/e9ecf2" width="22"/>DeepSeek</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/googlegemini/e9ecf2" width="22"/>Gemini</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/claude/e9ecf2" width="22"/>Claude</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/resend/e9ecf2" width="22"/>Resend</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/github/e9ecf2" width="22"/>GitHub</span><span class="logo-t">Remotion</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/ffmpeg/e9ecf2" width="22"/>FFmpeg</span><span class="logo-t">Playwright</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/threedotjs/e9ecf2" width="22"/>Three.js</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/php/e9ecf2" width="22"/>PHP</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/mongodb/e9ecf2" width="22"/>MongoDB</span><span class="logo-t">Mux</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/python/e9ecf2" width="22"/>Python</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/googlechrome/e9ecf2" width="22"/>Chrome extensions</span></div>
+<div class="logos"><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/postgresql/e9ecf2" width="22"/>PostgreSQL</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/anthropic/e9ecf2" width="22"/>Claude</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/whatsapp/e9ecf2" width="22"/>WhatsApp</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/instagram/e9ecf2" width="22"/>Instagram</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/mercadopago/e9ecf2" width="22"/>Mercado Pago</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/elevenlabs/e9ecf2" width="22"/>ElevenLabs</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/docker/e9ecf2" width="22"/>Docker</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/linux/e9ecf2" width="22"/>Linux</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/caddy/e9ecf2" width="22"/>Caddy</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/cloudflare/e9ecf2" width="22"/>Cloudflare</span><span class="logo-t"><img alt="" height="22" loading="lazy" src="https://cdn.simpleicons.org/git/e9ecf2" width="22"/>Git</span></div>
 </div>
 <div class="wrap">
 <div class="herramientas">
-<div class="herramienta"><b>Go and HTMX<small>the new version</small></b><p>Architecture and performance improvements with Go and HTMX on PostgreSQL, with each business's data isolated through Row Level Security.</p></div>
+<div class="herramienta"><b>Proprietary core<small>the new version</small></b><p>Fourth generation since 2013: a high-performance core rewritten from scratch on PostgreSQL, with each business's data isolated through Row Level Security.</p></div>
 <div class="herramienta"><b>Claude API<small>Jarvis</small></b><p>Jarvis runs the business in plain language, over WhatsApp or from the panel: it builds full pages, adds and edits products and prices, turns photos of price lists and promo flyers into data, analyzes websites and Instagram and organizes tasks. It asks for confirmation before sensitive actions.</p></div>
-<div class="herramienta"><b>Zernio<small>social media and messaging</small></b><p>Connects each business's WhatsApp, Instagram and Facebook accounts. Messages and comments come in through it, and replies and scheduled posts go out.</p></div>
-<div class="herramienta"><b>Mercado Pago<small>payments</small></b><p>Store checkout and payment confirmation via webhook, with every notification processed exactly once even if it arrives twice.</p></div>
-<div class="herramienta"><b>Next.js and React<small>the application</small></b><p>Fast server-rendered public sites and the business admin panel, all in TypeScript.</p></div>
-<div class="herramienta"><b>PostgreSQL and Drizzle<small>the data</small></b><p>Typed schema, versioned migrations and daily backups with retention.</p></div>
-<div class="herramienta"><b>AI models<small>DeepSeek · OpenAI · Gemini</small></b><p>Automated replies, the Jarvis assistant in the panel and image generation. I use low-cost models where they're enough and the most powerful ones only where they make a difference.</p></div>
-<div class="herramienta"><b>Video factory<small>Remotion · ElevenLabs · FFmpeg</small></b><p>My own repository that builds reels and lessons from a JSON script: ElevenLabs voice-over (including a cloned voice), word-by-word subtitles, rendering with Remotion and editing with FFmpeg.</p></div>
-<div class="herramienta"><b>Image factory<small>Node.js · Chrome extension</small></b><p>A local Node.js queue and my own Chrome extension that request images from ChatGPT in batches, detect the result, retry when rate-limited and save each image in its place.</p></div>
-<div class="herramienta"><b>Playwright<small>screenshots and tutorials</small></b><p>Walks through the panels automatically to take screenshots and build tutorial videos for each screen.</p></div>
-<div class="herramienta"><b>PHP and MongoDB<small>Nueva Dermo</small></b><p>Nueva Dermo's course platform: HLS video lessons (Mux), certificates with QR codes, per-service store and admin panel.</p></div>
-<div class="herramienta"><b>ElevenLabs and Remotion<small>video</small></b><p>Voice-overs and code-animated videos for reels: script, voice, subtitles and rendering, fully automated.</p></div>
-<div class="herramienta"><b>Cloudflare<small>domains and images</small></b><p>DNS and proxy for every client domain, and R2 to store images with thumbnails generated on upload.</p></div>
-<div class="herramienta"><b>Linux, Caddy and systemd<small>infrastructure</small></b><p>Own server with automatic HTTPS per domain, supervised services, WireGuard VPN and Docker for the databases.</p></div>
+<div class="herramienta"><b>WhatsApp and Instagram<small>messaging and social</small></b><p>Each business connects its accounts. Messages and comments come in there, and replies and scheduled posts go out.</p></div>
+<div class="herramienta"><b>Mercado Pago<small>payments</small></b><p>Store checkout, credits and payment confirmation by webhook, with each notification processed only once even if it arrives twice.</p></div>
+<div class="herramienta"><b>PostgreSQL<small>the data</small></b><p>Row Level Security per business, versioned migrations and daily backups with retention.</p></div>
+<div class="herramienta"><b>AI models<small>routing</small></b><p>Each task goes to the right model: fast ones to classify and decide, Claude to act and write. Up to 8x lower cost per request.</p></div>
+<div class="herramienta"><b>Video factory<small>Remotion · ElevenLabs · FFmpeg</small></b><p>Reels and lessons from a script: ElevenLabs voice-over (including a cloned voice), word-by-word subtitles and automatic rendering.</p></div>
+<div class="herramienta"><b>Image factory<small>Node.js · Chrome extension</small></b><p>A local queue and a custom extension that request images in batches, detect the result, retry when rate-limited and save each one in place.</p></div>
+<div class="herramienta"><b>Playwright<small>screenshots and testing</small></b><p>Automatically walks through sites and panels to take screenshots, build tutorials and test every screen.</p></div>
+<div class="herramienta"><b>Linux, Docker and Caddy<small>infrastructure</small></b><p>Own servers with automatic HTTPS per domain, Cloudflare in front, supervised services and backups.</p></div>
 </div>
 </div>
 </section>
 <section class="bloque" id="sitios">
 <div class="wrap angosto texto">
-<span class="mono eyebrow">In production</span>
-<h2>Sites running on the platform</h2>
-<p>They all come from the same codebase. Visit any of them: you can browse the catalog, filter and build a cart.</p>
+<span class="mono eyebrow">Live</span>
+<h2>14 systems, one per industry</h2>
+<p>They all come from the same codebase. Each one has its website, its order form and its panel. Open any of them: they are real demos with test data.</p>
 </div>
 <div class="wrap">
 <div class="sitios">
-<a class="sitio" href="https://akanesushi.com.ar" rel="noopener" target="_blank"><img alt="Akane Sushi" loading="lazy" src="/img/akanesushi.webp"/><div><b>Akane Sushi</b><span>Online menu and orders</span></div></a>
-<a class="sitio" href="https://goldacademia.com.ar" rel="noopener" target="_blank"><img alt="Gold Academia" loading="lazy" src="/img/goldacademia.webp"/><div><b>Gold Academia</b><span>Courses and store</span></div></a>
-<a class="sitio" href="https://selectpadel.icom.ar" rel="noopener" target="_blank"><img alt="Select Padel" loading="lazy" src="/img/selectpadel.webp"/><div><b>Select Padel</b><span>E-commerce with variants</span></div></a>
-<a class="sitio" href="https://modocrack.icom.ar" rel="noopener" target="_blank"><img alt="Modo Crack" loading="lazy" src="/img/modocrack.webp"/><div><b>Modo Crack</b><span>Landing page, course and store</span></div></a>
-<a class="sitio" href="https://dentalglow.icom.ar" rel="noopener" target="_blank"><img alt="DentalGlow" loading="lazy" src="/img/dentalglow.webp"/><div><b>DentalGlow</b><span>Product and accessories</span></div></a>
-<a class="sitio" href="https://nexoinmobiliaria.icom.ar" rel="noopener" target="_blank"><img alt="Nexo Inmobiliaria" loading="lazy" src="/img/nexoinmobiliaria.webp"/><div><b>Nexo Inmobiliaria</b><span>Property search</span></div></a>
-<a class="sitio" href="https://altagama.com.ar" rel="noopener" target="_blank"><img alt="Alta Gama" loading="lazy" src="/img/altagama.webp"/><div><b>Alta Gama</b><span>The agency's website</span></div></a>
-<a class="sitio" href="https://github.com/bmsteg/altagama-page-builder" rel="noopener" target="_blank"><div style="padding:18px 16px"><b>Sample code ↗</b><span>The block-based page renderer, published on GitHub.</span></div></a>
+<a class="sitio" href="https://demoag-solyspa.icom.ar" rel="noopener" target="_blank"><img alt="Sol y Spa" loading="lazy" src="/img/ag/demo/web-solyspa.webp"/><div><b>Sol y Spa</b><span>Beauty salon</span></div></a>
+<a class="sitio" href="https://demoag-speakupinstituto.icom.ar" rel="noopener" target="_blank"><img alt="Speak Up Instituto" loading="lazy" src="/img/ag/demo/web-speakupinstituto.webp"/><div><b>Speak Up Instituto</b><span>Academy</span></div></a>
+<a class="sitio" href="https://demoag-casasdeldelta.icom.ar" rel="noopener" target="_blank"><img alt="Casas del Delta" loading="lazy" src="/img/ag/demo/web-casasdeldelta.webp"/><div><b>Casas del Delta</b><span>Lodging</span></div></a>
+<a class="sitio" href="https://demoag-andamioalquiler.icom.ar" rel="noopener" target="_blank"><img alt="Andamio Alquiler" loading="lazy" src="/img/ag/demo/web-andamioalquiler.webp"/><div><b>Andamio Alquiler</b><span>Equipment rental</span></div></a>
+<a class="sitio" href="https://demoag-mesadelchef.icom.ar" rel="noopener" target="_blank"><img alt="La Mesa del Chef" loading="lazy" src="/img/ag/demo/web-mesadelchef.webp"/><div><b>La Mesa del Chef</b><span>Catering</span></div></a>
+<a class="sitio" href="https://demoag-hilvanarreglos.icom.ar" rel="noopener" target="_blank"><img alt="Hilván Arreglos" loading="lazy" src="/img/ag/demo/web-hilvanarreglos.webp"/><div><b>Hilván Arreglos</b><span>Tailoring</span></div></a>
+<a class="sitio" href="https://demoag-lavaderoburbujas.icom.ar" rel="noopener" target="_blank"><img alt="Lavadero Burbujas" loading="lazy" src="/img/ag/demo/web-lavaderoburbujas.webp"/><div><b>Lavadero Burbujas</b><span>Car detailing</span></div></a>
+<a class="sitio" href="https://demoag-distribuidoraelfaro.icom.ar" rel="noopener" target="_blank"><img alt="Distribuidora El Faro" loading="lazy" src="/img/ag/demo/web-distribuidoraelfaro.webp"/><div><b>Distribuidora El Faro</b><span>Distributor</span></div></a>
+<a class="sitio" href="https://demoag-salonlaglorieta.icom.ar" rel="noopener" target="_blank"><img alt="Salón La Glorieta" loading="lazy" src="/img/ag/demo/web-salonlaglorieta.webp"/><div><b>Salón La Glorieta</b><span>Events</span></div></a>
+<a class="sitio" href="https://demoag-ferreteriaeltornillo.icom.ar" rel="noopener" target="_blank"><img alt="Ferretería El Tornillo" loading="lazy" src="/img/ag/demo/web-ferreteriaeltornillo.webp"/><div><b>Ferretería El Tornillo</b><span>Hardware store</span></div></a>
+<a class="sitio" href="https://demoag-pulsogym.icom.ar" rel="noopener" target="_blank"><img alt="Pulso Gym" loading="lazy" src="/img/ag/demo/web-pulsogym.webp"/><div><b>Pulso Gym</b><span>Gym</span></div></a>
+<a class="sitio" href="https://demoag-copiadebarrio.icom.ar" rel="noopener" target="_blank"><img alt="Copia de Barrio" loading="lazy" src="/img/ag/demo/web-copiadebarrio.webp"/><div><b>Copia de Barrio</b><span>Print shop</span></div></a>
+<a class="sitio" href="https://demoag-puertapropiedades.icom.ar" rel="noopener" target="_blank"><img alt="Puerta Propiedades" loading="lazy" src="/img/ag/demo/web-puertapropiedades.webp"/><div><b>Puerta Propiedades</b><span>Real estate</span></div></a>
+<a class="sitio" href="https://demoag-bancodetaller.icom.ar" rel="noopener" target="_blank"><img alt="Banco de Taller" loading="lazy" src="/img/ag/demo/web-bancodetaller.webp"/><div><b>Banco de Taller</b><span>Repair shop</span></div></a>
+<a class="sitio" href="/en/clientes/"><img alt="Clients 2021–2022" loading="lazy" src="/img/clientes/magicshoes.webp"/><div><b>Clients 2021–2022 →</b><span>Ten stores from the first stage, recovered and published again.</span></div></a>
+<a class="sitio" href="https://altagama.com.ar/ejemplos" rel="noopener" target="_blank"><img alt="228 sample sites" loading="lazy" src="/img/ag/ejemplos.webp"/><div><b>228 sample sites ↗</b><span>Stores, menus and service websites for every industry.</span></div></a>
 </div>
 </div>
 </section>
@@ -412,9 +448,11 @@
 <div class="wrap">
 <div>
 <h2>Want to see it in action?</h2>
-<p>I can walk you through the panel on a call, or send you more details by email.</p>
+<p>Visit altagama.com.ar and try the systems, or I can walk you through it on a call.</p>
 </div>
-<div class="acciones"><a class="btn primary" href="mailto:stegmanmaxi@gmail.com">stegmanmaxi@gmail.com</a> <a class="btn" href="/en/">Back to portfolio</a></div>
+<div class="acciones"><a class="btn primary" href="https://altagama.com.ar" rel="noopener" target="_blank">Visit altagama.com.ar ↗</a>
+<a class="btn" href="mailto:stegmanmaxi@gmail.com">stegmanmaxi@gmail.com</a>
+<a class="btn" href="/en/">Back to portfolio</a></div>
 </div>
 </section>
 </main>
